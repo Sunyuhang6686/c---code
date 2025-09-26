@@ -1,0 +1,12 @@
+{
+    "editor.fontSize": 20,
+    "files.associations": {
+        "*.go": "go",
+        "iostream": "cpp",
+        "deque": "cpp",
+        "string": "cpp",
+        "vector": "cpp",
+        "ostream": "cpp",
+        "iosfwd": "cpp"
+    }
+}
